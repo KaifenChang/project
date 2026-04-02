@@ -1,0 +1,7 @@
+{
+  "model": "pcann",
+  "resolution": 1024,
+  "n_params": 197504,
+  "best_test_error": 0.029561987705528738,
+  "final_test_error": 0.029910996183753015
+}

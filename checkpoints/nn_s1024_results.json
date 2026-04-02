@@ -1,0 +1,7 @@
+{
+  "model": "nn",
+  "resolution": 1024,
+  "n_params": 132609,
+  "best_test_error": 0.5859769225120545,
+  "final_test_error": 0.5870575249195099
+}

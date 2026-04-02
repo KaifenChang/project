@@ -1,0 +1,7 @@
+{
+  "model": "fno",
+  "resolution": 1024,
+  "n_params": 287937,
+  "best_test_error": 0.0053553964709863065,
+  "final_test_error": 0.010002277325838804
+}

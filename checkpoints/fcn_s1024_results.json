@@ -1,0 +1,7 @@
+{
+  "model": "fcn",
+  "resolution": 1024,
+  "n_params": 150209,
+  "best_test_error": 0.5470051854848862,
+  "final_test_error": 0.5859609991312027
+}
